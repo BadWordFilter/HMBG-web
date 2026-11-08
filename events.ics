@@ -1690,6 +1690,16 @@ DESCRIPTION:주최: Dylan Browne · 참가 36명 · Ranked\nhttps://itch.io
 URL:https://itch.io/jam/hand-crafted-jam
 END:VEVENT
 BEGIN:VEVENT
+UID:itch-jamference-ai-game-jam-hack-4@hmbg.kr
+DTSTAMP:20261108T123824Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261121
+SUMMARY:[게임잼] Jamference: AI Game Jam Hack 4
+DESCRIPTION:주최: dg · 참가 13명 · Ranked\nhttps://itch.io/jam/jamfe
+ rence-ai-game-jam-hack-4
+URL:https://itch.io/jam/jamference-ai-game-jam-hack-4
+END:VEVENT
+BEGIN:VEVENT
 UID:itch-liberen-el-parana-gamejam@hmbg.kr
 DTSTAMP:20261031T034316Z
 DTSTART;VALUE=DATE:20261113
