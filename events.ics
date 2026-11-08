@@ -1803,6 +1803,16 @@ DESCRIPTION:주최: tobias · 참가 15명 · Ranked\nhttps://itch.io/jam/m
 URL:https://itch.io/jam/micro-jam-070
 END:VEVENT
 BEGIN:VEVENT
+UID:itch-nsfw-minijam-35@hmbg.kr
+DTSTAMP:20261108T035514Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261124
+SUMMARY:[게임잼] NSFW MiniJam #35
+DESCRIPTION:주최: D-R-69 · 참가 13명 · Ranked\nhttps://itch.io/jam/n
+ sfw-minijam-35
+URL:https://itch.io/jam/nsfw-minijam-35
+END:VEVENT
+BEGIN:VEVENT
 UID:itch-the-sam-game-jam-2026@hmbg.kr
 DTSTAMP:20261102T102729Z
 DTSTART;VALUE=DATE:20261114
@@ -1883,6 +1893,16 @@ DESCRIPTION:주최: Nitori\, WelpThatWorked\, GreatHornedOwl\, SolarisSect\
  eon\, Kevin Minh · 참가 21명 · Ranked\nhttps://itch.io/jam/touhou-jam
  -17
 URL:https://itch.io/jam/touhou-jam-17
+END:VEVENT
+BEGIN:VEVENT
+UID:itch-game-writing-sig-arcjam-2026@hmbg.kr
+DTSTAMP:20261108T035505Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261125
+SUMMARY:[게임잼] Game Writing SIG Arcjam 2026
+DESCRIPTION:주최: Arcweave\, IGDA Game Writing SIG · 참가 101명 · Ra
+ nked\nhttps://itch.io/jam/game-writing-sig-arcjam-2026
+URL:https://itch.io/jam/game-writing-sig-arcjam-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:itch-gmt-jam-1@hmbg.kr
@@ -2096,6 +2116,16 @@ SUMMARY:[게임잼] Grassroots Game Jam 2026
 DESCRIPTION:주최: Grassroots Game Jam\, Brian Neff\, Raven's Library · 
  참가 71명 · Ranked\nhttps://itch.io/jam/grassroots-game-jam-2026
 URL:https://itch.io/jam/grassroots-game-jam-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:itch-all-tools-allowed-4@hmbg.kr
+DTSTAMP:20261108T035515Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261209
+SUMMARY:[게임잼] All Tools Allowed #4 — A Critics Arcade AI Game Jam
+DESCRIPTION:주최: Critics Arcade · 참가 11명 · Ranked\nhttps://itch.
+ io/jam/all-tools-allowed-4
+URL:https://itch.io/jam/all-tools-allowed-4
 END:VEVENT
 BEGIN:VEVENT
 UID:itch-gamedevtv-holiday-jam-2026@hmbg.kr
