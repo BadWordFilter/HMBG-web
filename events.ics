@@ -1659,6 +1659,16 @@ DESCRIPTION:주최: ltbClyde · 참가 11명 · Ranked\nhttps://itch.io/jam
 URL:https://itch.io/jam/monochrome-jam-by-clyde
 END:VEVENT
 BEGIN:VEVENT
+UID:itch-cute-curious-game-jam@hmbg.kr
+DTSTAMP:20261110T140928Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261212
+SUMMARY:[게임잼] Cute & Curious Game Jam!
+DESCRIPTION:주최: Lullayfish · 참가 36명 · Ranked\nhttps://itch.io/j
+ am/cute-curious-game-jam
+URL:https://itch.io/jam/cute-curious-game-jam
+END:VEVENT
+BEGIN:VEVENT
 UID:itch-denpa-vn-jam-2026@hmbg.kr
 DTSTAMP:20261012T025124Z
 DTSTART;VALUE=DATE:20261111
@@ -1668,6 +1678,16 @@ DESCRIPTION:주최: denparin\, denpa\, kalinzero\, canislatransed · 진행
   중 · 제출 마감일 · 참가 384명\nhttps://itch.io/jam/denpa-vn-ja
  m-2026
 URL:https://itch.io/jam/denpa-vn-jam-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:itch-music-travel-rpg-9@hmbg.kr
+DTSTAMP:20261110T140929Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261117
+SUMMARY:[게임잼] 🎵🏜️ Music Jam: Travel RPG #9: Desert Dune Trek
+DESCRIPTION:주최: Tokyo Frequency · 참가 31명 · Ranked\nhttps://itch
+ .io/jam/music-travel-rpg-9
+URL:https://itch.io/jam/music-travel-rpg-9
 END:VEVENT
 BEGIN:VEVENT
 UID:itch-2026-epic-ai-megajam@hmbg.kr
@@ -1771,6 +1791,16 @@ SUMMARY:[게임잼] Crimson Game Jam 2026
 DESCRIPTION:주최: WSU Game Dev · 참가 19명 · Ranked\nhttps://itch.io
  /jam/crimson-game-jam-2026
 URL:https://itch.io/jam/crimson-game-jam-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:itch-devlup-fall-game-jam-26@hmbg.kr
+DTSTAMP:20261110T140933Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261117
+SUMMARY:[게임잼] DevLUp Fall Game Jam '26
+DESCRIPTION:주최: DevLUp FSU · 참가 17명 · Ranked\nhttps://itch.io/j
+ am/devlup-fall-game-jam-26
+URL:https://itch.io/jam/devlup-fall-game-jam-26
 END:VEVENT
 BEGIN:VEVENT
 UID:itch-gmjam2026@hmbg.kr
@@ -1986,6 +2016,16 @@ SUMMARY:[게임잼] Creepy Cozy Solstice Game Jam
 DESCRIPTION:주최: Unlucky Planet Games · 참가 14명 · Ranked\nhttps:/
  /itch.io/jam/creepy-cozy-solstice-game-jam
 URL:https://itch.io/jam/creepy-cozy-solstice-game-jam
+END:VEVENT
+BEGIN:VEVENT
+UID:itch-epitech-game-jam@hmbg.kr
+DTSTAMP:20261110T140929Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261201
+SUMMARY:[게임잼] Epitech Game Jam
+DESCRIPTION:주최: Yoyott29\, 4rthurV · 참가 29명 · Ranked\nhttps://i
+ tch.io/jam/epitech-game-jam
+URL:https://itch.io/jam/epitech-game-jam
 END:VEVENT
 BEGIN:VEVENT
 UID:ycC3u5GlMGFwWjtvO7O7@hmbg.kr
@@ -2276,6 +2316,16 @@ SUMMARY:[게임잼] Seasonal RPG Game Jam #1 - Autumn 2026
 DESCRIPTION:주최: artistotel · 진행 중 · 제출 마감일 · 참가 
  212명\nhttps://itch.io/jam/seasonal-rpg-game-jam-1
 URL:https://itch.io/jam/seasonal-rpg-game-jam-1
+END:VEVENT
+BEGIN:VEVENT
+UID:itch-wmj2026@hmbg.kr
+DTSTAMP:20261110T140936Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261230
+SUMMARY:[게임잼] Winter MelonJam 2026 ❄️🍈
+DESCRIPTION:주최: Cupertino Game Dev Club · 참가 15명 · Ranked\nhttp
+ s://itch.io/jam/wmj2026
+URL:https://itch.io/jam/wmj2026
 END:VEVENT
 BEGIN:VEVENT
 UID:3YbIUFoQ9WmSSSDzAjU3@hmbg.kr
