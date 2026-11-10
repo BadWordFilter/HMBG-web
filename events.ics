@@ -2038,6 +2038,16 @@ DESCRIPTION:주최: PIXEL FORGE · 참가 96명 · Ranked\nhttps://itch.io/
 URL:https://itch.io/jam/pixel-forge-mega-jam
 END:VEVENT
 BEGIN:VEVENT
+UID:itch-slapjam-ai-3@hmbg.kr
+DTSTAMP:20261110T211036Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261202
+SUMMARY:[게임잼] Slapjam #3
+DESCRIPTION:주최: slapjam\, Arashi\, tobias · 참가 16명 · Ranked\nht
+ tps://itch.io/jam/slapjam-ai-3
+URL:https://itch.io/jam/slapjam-ai-3
+END:VEVENT
+BEGIN:VEVENT
 UID:HVKoUHc50pJFgCG5Bc4U@hmbg.kr
 DTSTAMP:20261012T025611Z
 DTSTART;VALUE=DATE:20261201
@@ -2076,6 +2086,16 @@ SUMMARY:[게임잼] Jam for All BASIC Dialects (#8)
 DESCRIPTION:주최: david.JamIsFun · 참가 10명 · Ranked\nhttps://itch.
  io/jam/jam-for-all-basic-dialects-8
 URL:https://itch.io/jam/jam-for-all-basic-dialects-8
+END:VEVENT
+BEGIN:VEVENT
+UID:itch-playtest-feedback-exchange-jam-10@hmbg.kr
+DTSTAMP:20261110T211044Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:[게임잼] Playtest & Feedback Exchange Jam #10
+DESCRIPTION:주최: One Joyful Day · 진행 중 · 제출 마감일 · 참
+ 가 101명\nhttps://itch.io/jam/playtest-feedback-exchange-jam-10
+URL:https://itch.io/jam/playtest-feedback-exchange-jam-10
 END:VEVENT
 BEGIN:VEVENT
 UID:itch-yuri-jam-2026@hmbg.kr
