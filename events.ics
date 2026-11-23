@@ -2048,6 +2048,17 @@ DESCRIPTION:주최: slapjam\, Arashi\, tobias · 참가 16명 · Ranked\nht
 URL:https://itch.io/jam/slapjam-ai-3
 END:VEVENT
 BEGIN:VEVENT
+UID:wevity-112518@hmbg.kr
+DTSTAMP:20261123T113938Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:[공모전] Build with Qwen: AutoRAG Hackathon 2026
+DESCRIPTION:주최: 알리바바 클라우드\, Markr\, 브레인크루 · 
+ 분야: 웹/모바일/IT · 접수 마감일\nhttps://www.wevity.com/?c=fi
+ nd&s=1&gbn=view&gp=1&ix=112518
+URL:https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112518
+END:VEVENT
+BEGIN:VEVENT
 UID:HVKoUHc50pJFgCG5Bc4U@hmbg.kr
 DTSTAMP:20261012T025611Z
 DTSTART;VALUE=DATE:20261201
