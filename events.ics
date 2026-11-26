@@ -2449,6 +2449,18 @@ DESCRIPTION:주최: MOC · 참가 199명\nhttps://itch.io/jam/4-page-comic-
 URL:https://itch.io/jam/4-page-comic-jam-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:wevity-112589@hmbg.kr
+DTSTAMP:20261126T114803Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:[공모전] 뉴테이크 AI 영상 공모전 - NEW TAKE ON AI
+DESCRIPTION:주최: 뉴테이크 · 분야: 광고/마케팅\, 논문/리
+ 포트\, 웹/모바일/IT\, 게임/소프트웨어\, 예체능/미술/음
+ 악\, 대외활동/서포터즈 · 접수 마감일\nhttps://www.wevity.co
+ m/?c=find&s=1&gbn=view&gp=1&ix=112589
+URL:https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112589
+END:VEVENT
+BEGIN:VEVENT
 UID:itch-month-of-horror-4@hmbg.kr
 DTSTAMP:20261024T075045Z
 DTSTART;VALUE=DATE:20270107
