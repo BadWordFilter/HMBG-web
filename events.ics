@@ -2439,6 +2439,19 @@ DESCRIPTION:주최: earacorn · 진행 중 · 제출 마감일 · 참가 23
 URL:https://itch.io/jam/what-are-you-afraid-of-
 END:VEVENT
 BEGIN:VEVENT
+UID:wevity-112588@hmbg.kr
+DTSTAMP:20261217T173218Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[공모전] 창업천재를 찾습니다. 3억원의 주인공이 
+ 되세요
+DESCRIPTION:주최: 창업천재단 주식회사 · 분야: 기획/아이
+ 디어\, 광고/마케팅\, 웹/모바일/IT\, 게임/소프트웨어\, 
+ 과학/공학\, 취업/창업 · 접수 마감일\nhttps://www.wevity.com/
+ ?c=find&s=1&gbn=view&gp=1&ix=112588
+URL:https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112588
+END:VEVENT
+BEGIN:VEVENT
 UID:iO5vSpNtBiod9igzPOQW@hmbg.kr
 DTSTAMP:20261012T025613Z
 DTSTART;VALUE=DATE:20270105
